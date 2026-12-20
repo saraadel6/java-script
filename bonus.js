@@ -1,4 +1,4 @@
-//Bouns
+//Bonus
 var createCounter = function(init){
     let original = init;
     let obj = {
